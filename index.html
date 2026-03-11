@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kame House | Comida al Paso en Talcahuano</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{box-sizing:border-box}
+
+body{
+margin:0;
+font-family:'Poppins',sans-serif;
+background-image:url('logo-kame-house.jpeg');
+background-size:cover;
+background-position:center;
+background-attachment:fixed;
+background-repeat:no-repeat;
+color:#222;
+overflow-x:hidden
+}
+
+/* ESFERAS DEL DRAGON FLOTANDO */
+.dragonball{
+position:fixed;
+width:40px;
+height:40px;
+background:#ff7a00;
+border-radius:50%;
+box-shadow:0 0 10px rgba(0,0,0,0.4);
+animation:float 12s infinite linear;
+opacity:.6
+}
+
+.dragonball::after{
+content:"★";
+color:#b30000;
+font-size:20px;
+position:absolute;
+left:50%;
+top:50%;
+transform:translate(-50%,-50%)
+}
+
+.ball1{left:10%;top:80%;animation-delay:0s}
+.ball2{left:80%;top:70%;animation-delay:4s}
+.ball3{left:50%;top:90%;animation-delay:8s}
+
+@keyframes float{
+0%{transform:translateY(0)}
+50%{transform:translateY(-120px)}
+100%{transform:translateY(0)}
+}
+
+/* HEADER */
+header{
+background:linear-gradient(135deg,#ff7a00,#ff3c00);
+color:white;
+padding:70px 20px;
+text-align:center;
+border-bottom:6px solid #ffd000
+}
+
+.logo{
+width:130px;
+margin-bottom:10px
+}
+
+header h1{
+font-size:52px;
+margin:0;
+letter-spacing:2px;
+animation:aura 2s infinite alternate
+}
+
+@keyframes aura{
+from{text-shadow:0 0 10px #ffd000}
+to{text-shadow:0 0 25px #fff200}
+}
+
+header p{
+font-size:20px;
+margin-top:10px
+}
+
+.hero-btn{
+margin-top:25px;
+display:inline-block;
+background:#ffd000;
+color:#000;
+padding:14px 30px;
+border-radius:40px;
+font-weight:700;
+text-decoration:none;
+box-shadow:0 6px 14px rgba(0,0,0,0.3)
+}
+
+/* NAV */
+nav{
+background:#0a2a66;
+padding:14px;
+text-align:center
+}
+
+nav a{
+color:white;
+margin:0 18px;
+text-decoration:none;
+font-weight:600
+}
+
+section{
+padding:60px 20px;
+max-width:1100px;
+margin:auto
+}
+
+h2{
+text-align:center;
+margin-bottom:40px;
+font-size:34px;
+color:#0a2a66
+}
+
+/* TARJETAS MENU */
+.menu-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px
+}
+
+.card{
+background:white;
+border-radius:16px;
+padding:30px 20px;
+text-align:center;
+box-shadow:0 8px 20px rgba(0,0,0,0.15);
+transition:transform .2s, box-shadow .2s;
+border:4px solid #ffd000
+}
+
+.card:hover{
+transform:translateY(-8px) scale(1.03);
+box-shadow:0 14px 30px rgba(0,0,0,0.25)
+}
+
+.card h3{
+margin:0;
+color:#ff3c00;
+font-size:22px
+}
+
+.card p{
+margin-top:10px
+}
+
+/* PROMOCIONES */
+.promos{
+background:#fff3c4;
+border-radius:20px;
+padding:40px;
+text-align:center;
+box-shadow:0 10px 25px rgba(0,0,0,0.15)
+}
+
+.promo-item{
+font-size:22px;
+font-weight:600;
+margin:15px 0
+}
+
+/* SECCIONES */
+.highlight{
+background:white;
+border-radius:20px;
+padding:40px;
+text-align:center;
+box-shadow:0 8px 20px rgba(0,0,0,0.15)
+}
+
+.location{text-align:center}
+
+iframe{
+border-radius:12px;
+margin-top:20px
+}
+
+/* BOTONES FLOTANTES */
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:16px 24px;
+border-radius:50px;
+font-weight:700;
+text-decoration:none;
+box-shadow:0 6px 18px rgba(0,0,0,0.25)
+}
+
+.instagram{
+position:fixed;
+bottom:80px;
+right:20px;
+background:#E4405F;
+color:white;
+padding:14px 22px;
+border-radius:50px;
+font-weight:700;
+text-decoration:none;
+box-shadow:0 6px 18px rgba(0,0,0,0.25)
+}
+
+footer{
+background:#0a2a66;
+color:white;
+text-align:center;
+padding:30px 20px;
+margin-top:40px
+}
+
+@media(max-width:600px){
+header h1{font-size:36px}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="dragonball ball1"></div>
+<div class="dragonball ball2"></div>
+<div class="dragonball ball3"></div>
+
+<header>
+<img src="logo-kame-house.jpeg" alt="Logo Kame House" class="logo">
+<h1>KAME HOUSE</h1>
+<p>Comida poderosa para verdaderos guerreros 🍟🔥</p>
+<p>Bulnes 136 · Local 5 · Talcahuano</p>
+<a class="hero-btn" href="https://wa.me/56930291594" target="_blank">Pedir por WhatsApp</a>
+</header>
+
+<nav>
+<a href="#menu">Menú</a>
+<a href="#promos">Promociones</a>
+<a href="#dulces">Dulces</a>
+<a href="#ubicacion">Ubicación</a>
+<a href="#contacto">Contacto</a>
+</nav>
+
+<section class="highlight">
+<h2>Bienvenido a la Kame House</h2>
+<p>Un lugar donde entrenan los guerreros… ¡y también comen increíble! Aquí encontrarás papas fritas, burritos, fajitas, completos y dulces preparados al momento.</p>
+</section>
+
+<section id="menu">
+<h2>Menú del Maestro</h2>
+
+<div class="menu-grid">
+
+<div class="card">
+<h3>🍟 Papas Fritas Naturales</h3>
+<p>Crujientes papas con toppings poderosos.</p>
+</div>
+
+<div class="card">
+<h3>🌯 Fajitas</h3>
+<p>Proteína, vegetales y sabor nivel super sayajin.</p>
+</div>
+
+<div class="card">
+<h3>🌯 Burritos</h3>
+<p>Grandes, sabrosos y llenos de energía.</p>
+</div>
+
+<div class="card">
+<h3>🥗 Bowl</h3>
+<p>Opciones frescas para recargar poder.</p>
+</div>
+
+<div class="card">
+<h3>🌭 Completos</h3>
+<p>El clásico chileno versión guerrero.</p>
+</div>
+
+<div class="card">
+<h3>🥟 Empanadas de Horno</h3>
+<p>Variedades disponibles cada día.</p>
+</div>
+
+</div>
+</section>
+
+<section id="promos" class="promos">
+<h2>Ataques Especiales (Promociones)</h2>
+
+<div class="promo-item">🔥 Fajitas desde $3.200</div>
+<div class="promo-item">🍟 Papas fritas con toppings especiales</div>
+<div class="promo-item">🌯 Burritos gigantes para guerreros</div>
+
+</section>
+
+<section id="dulces">
+<h2>Dulces del Maestro Roshi</h2>
+
+<div class="menu-grid">
+
+<div class="card"><h3>🍩 Donuts</h3></div>
+<div class="card"><h3>🍪 Alfajores</h3></div>
+<div class="card"><h3>🍰 Mendocinos</h3></div>
+<div class="card"><h3>🧁 Muffins</h3></div>
+<div class="card"><h3>🍥 Rollitos de Canela</h3></div>
+<div class="card"><h3>🥣 Yogurt con Cereal</h3></div>
+
+</div>
+</section>
+
+<section id="ubicacion" class="location">
+<h2>Encuentra la Kame House</h2>
+<p>Bulnes 136 Local 5 · Talcahuano</p>
+<iframe src="https://www.google.com/maps?q=Bulnes+136+Talcahuano&output=embed" width="100%" height="320"></iframe>
+</section>
+
+<section id="contacto" class="highlight">
+<h2>Haz tu pedido</h2>
+<p>Escríbenos por WhatsApp y prepárate para una comida legendaria.</p>
+<p><strong>+56 9 3029 1594</strong></p>
+<a class="hero-btn" href="https://wa.me/56930291594" target="_blank">Enviar mensaje</a>
+</section>
+
+<a class="instagram" href="#">Instagram</a>
+<a class="whatsapp" href="https://wa.me/56930291594" target="_blank">WhatsApp</a>
+
+<footer>
+<p>© 2026 Kame House · Talcahuano</p>
+</footer>
+
+</body>
+</html>
